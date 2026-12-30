@@ -1,0 +1,21 @@
+[project]
+name = "gci-world-2026-home-credit"
+version = "1.1.0"
+description = "Home Credit Default Risk GCI World 2026 — Leakage-free Stratified 5-Fold Rank Ensemble"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 115
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "S", "B", "UP", "SIM", "C4", "PIE", "RUF"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101"]
+"tutorial.ipynb" = ["S101", "E501"]
