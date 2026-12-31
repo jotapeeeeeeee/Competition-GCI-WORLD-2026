@@ -1,0 +1,20 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Raw competition datasets & scratch training outputs
+input/
+catboost_info/
+tutorial.zip
+output/tutorial.ipynb
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
